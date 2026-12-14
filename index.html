@@ -1,33 +1,31 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!doctype html>
+<html lang="de">
   <head>
-    <title>&#9786;</title>
-    <meta http-equiv="content-type" content="text/html;charset=iso-8859-1" />
-    <meta http-equiv="content-script-type" content="text/javascript" />
-    <meta http-equiv="content-style-type" content="text/css" />
-    <meta name="Author" content="PT (philipp@tavra.de)" />
-    <style type="text/css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="PT (philipp@tavra.de)" />
+    <title>☺</title>
+    <style>
+      html,
       body {
-        color: #000000;
-        font-weight: bold;
-        font-family: Verdana, sans-serif;
-        text-align: center;
-        margin: 0px;
-        background-color: #ffffff;
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        background: #fff;
+        color: #000;
+        font: bold 80vh/1 Verdana, sans-serif;
+      }
+      .hidden {
+        display: none;
       }
     </style>
-    <script type="text/javascript">
-      function resizer() {
-        var font = document.all
-          ? (4 / 5) * document.documentElement.clientHeight
-          : (4 / 5) * window.innerHeight;
-        document.getElementsByTagName("body")[0].style.fontSize = font + "px";
-      }
-      window.onresize = resizer;
-    </script>
   </head>
-  <body style="font-size: 1px" onLoad="resizer()">
-    <div style="display: none">Philipp Tavra</div>
-    <div>&#9786;</div>
+  <body>
+    <div class="hidden">Philipp Tavra</div>
+    <div>☺</div>
   </body>
 </html>
